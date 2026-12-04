@@ -38,7 +38,7 @@ public class DataList<T> implements Serializable {
      * @param <T> 列表元素类型
      * @return 包装对象
      */
-    public static <T> DataList<T> of(List<T> list, Integer total) {
+    public static <T> DataList<T> of(List<T> list, int total) {
         DataList<T> vo = new DataList<T>();
         vo.setList(list);
         vo.setTotal(total);

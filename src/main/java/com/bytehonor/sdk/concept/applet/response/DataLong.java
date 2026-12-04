@@ -13,23 +13,15 @@ public class DataLong implements Serializable {
     private static final long serialVersionUID = -6318191886336616923L;
 
     private Long result;
-
-    /**
-     * 构建长整数结果对象。
-     *
-     * @param result 结果值
-     * @return 结果对象
-     */
-    public static DataLong of(Long result) {
-        return new DataLong(result);
-    }
-
-    public DataLong(Long result) {
-        this.result = result;
-    }
-
+    
     public DataLong() {
-        this(null);
+        this.result = 0L;
+    }
+
+    public static DataLong of(Long result) {
+        DataLong data = new DataLong();
+        data.setResult(result);
+        return data;
     }
 
     public Long getResult() {

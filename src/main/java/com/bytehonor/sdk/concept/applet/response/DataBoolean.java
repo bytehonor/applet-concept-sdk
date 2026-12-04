@@ -14,24 +14,24 @@ public class DataBoolean implements Serializable {
 
     private Boolean result;
 
-    /**
-     * 构建布尔结果对象。
-     *
-     * @param result 结果值
-     * @return 结果对象
-     */
-    public static DataBoolean of(Boolean result) {
-        return new DataBoolean(result);
-    }
-
-    public DataBoolean(Boolean result) {
-        this.result = result;
-    }
-
     public DataBoolean() {
-        this(false);
+        this.result = false;
     }
 
+    public static DataBoolean yes() {
+        return of(true);
+    }
+    
+    public static DataBoolean no() {
+        return of(false);
+    }
+    
+    public static DataBoolean of(Boolean result) {
+        DataBoolean data = new DataBoolean();
+        data.setResult(result);
+        return data;
+    }
+    
     public Boolean getResult() {
         return result;
     }

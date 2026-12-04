@@ -15,6 +15,10 @@ public class DataString implements Serializable {
     private static final long serialVersionUID = -2026720210560037542L;
 
     private String result;
+    
+    public DataString() {
+        this.result = StandardCode.SUCCESS;
+    }
 
     /**
      * 构建默认成功字符串结果（success）。
@@ -32,15 +36,9 @@ public class DataString implements Serializable {
      * @return 结果对象
      */
     public static DataString of(String result) {
-        return new DataString(result);
-    }
-
-    public DataString(String result) {
-        this.result = result;
-    }
-
-    public DataString() {
-        this(StandardCode.SUCCESS);
+        DataString data = new DataString();
+        data.setResult(result);
+        return data;
     }
 
     public String getResult() {

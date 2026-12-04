@@ -16,6 +16,18 @@ public class DataAccept implements Serializable {
     private String server;
 
     private Boolean status;
+    
+    public DataAccept() {
+        this.server = "";
+        this.status = false;
+    }
+    
+    public static DataAccept accept(String server) {
+        DataAccept data = new DataAccept();
+        data.setServer(server);
+        data.setStatus(true);
+        return data;
+    }
 
     public String getServer() {
         return server;

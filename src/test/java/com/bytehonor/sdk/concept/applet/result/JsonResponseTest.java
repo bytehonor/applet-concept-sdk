@@ -1,8 +1,8 @@
 package com.bytehonor.sdk.concept.applet.result;
 
-import static org.junit.Assert.assertTrue;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 import com.bytehonor.sdk.concept.applet.response.JsonResponse;
 
@@ -13,7 +13,7 @@ public class JsonResponseTest {
 		JsonResponse<String> res = new JsonResponse<String>();
 		int code = 1;
 		res.setCode(code);
-		assertTrue("testGetCode should return 'true'", res.getCode() == code);
+		assertTrue(res.getCode() == code, "testGetCode should return 'true'");
 	}
 
 	@Test
@@ -21,7 +21,7 @@ public class JsonResponseTest {
 		JsonResponse<String> res = new JsonResponse<String>();
 		String msg = "test";
 		res.setMessage(msg);
-		assertTrue("testGetMessage should return 'true'", msg.equals(res.getMessage()));
+		assertTrue(msg.equals(res.getMessage()), "testGetMessage should return 'true'");
 	}
 
 }

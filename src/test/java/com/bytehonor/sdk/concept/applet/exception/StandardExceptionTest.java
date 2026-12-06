@@ -1,8 +1,8 @@
 package com.bytehonor.sdk.concept.applet.exception;
 
-import static org.junit.Assert.assertTrue;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
-import org.junit.Test;
+import org.junit.jupiter.api.Test;
 
 public class StandardExceptionTest {
 
@@ -11,7 +11,7 @@ public class StandardExceptionTest {
 		int code = 1;
 		StandardException se = new StandardException(code, "test");
 
-		assertTrue("testGetCode should return 'true'", se.getCode() == code);
+		assertTrue(se.getCode() == code, "testGetCode should return 'true'");
 	}
 
 }
